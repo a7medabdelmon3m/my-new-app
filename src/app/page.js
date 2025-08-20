@@ -13,12 +13,8 @@ export default function Home() {
           height={38}
           priority
         />
-        <ol>
-          <li>
-            Get started by editing <code>src/app/page.js</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+        <h1>أهلا بيك يا أحمد 👋 في أول مشروع Next.js</h1>
+             <p>دا أول كود بتجربه بنفسك 🎉</p>
 
         <div className={styles.ctas}>
           <a
