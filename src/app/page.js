@@ -15,6 +15,7 @@ export default function Home() {
         />
         <h1>أهلا بيك يا أحمد 👋 في أول مشروع Next.js</h1>
              <p>دا أول كود بتجربه بنفسك 🎉</p>
+             <p>دا أخر كود بردو  بتجربه بنفسك 🎉</p>
 
         <div className={styles.ctas}>
           <a
